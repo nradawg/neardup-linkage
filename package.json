@@ -1,0 +1,25 @@
+{
+  "name": "neardup-linkage",
+  "version": "0.1.0",
+  "description": "Cluster near duplicate documents without pretending the similarity relation is transitive. Cohesive clusters, order independent output, and an explicit report of every non transitive triad.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nradawg/neardup-linkage.git"
+  },
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["deduplication", "near-duplicate", "minhash", "lsh", "jaccard", "clustering"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
